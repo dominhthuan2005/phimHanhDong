@@ -1,0 +1,1448 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/landing.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.2.0/css/all.css" />
+    <title>Home</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+
+<body>
+    <div style="position: relative;">
+        <nav class="navbar navbar-expand-lg netflix-navbar netflix-padding-left netflix-padding-right">
+            <div class="container-fluid">
+                <div class="netflix-row">
+                    <div class="left d-flex align-items-center">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="./img/logo-Netflix.png" alt="">
+                        </a>
+                        <div class="netflix-nav">
+                            <section>
+                                <button>Home</button>
+                                <button>TV Shows</button>
+                                <button>Movies</button>
+                                <button>News & Popular</button>
+                                <button>My List</button>
+                            </section>
+                        </div>
+                        <div class="netflix-dropdown-box dropdown">
+                            <button class="netflix-dropdown dropdown-toggle" type="button" id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Browse
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#">Home</a></li>
+                                <li><a class="dropdown-item" href="#">TV Shows</a></li>
+                                <li><a class="dropdown-item" href="#">Movies</a></li>
+                                <li><a class="dropdown-item" href="#">News & Popular</a></li>
+                                <li><a class="dropdown-item" href="#">My List</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="right d-flex align-items-center">
+                        <i class="bi bi-search"></i>
+                        <i class="bi bi-bell-fill"></i>
+                        <section class="netflix-profile">
+                            <img style="max-width: 40px; border-radius: 50%;" src="./img/landing/account.jpg" alt="">
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- /header -->
+
+        <!-- video -->
+        <div class="">
+            <section class="netflix-home-video">
+                <div class="top"></div>
+                <div class="bottom"></div>
+                <video id="homeVideo"
+                    src="./img/video/Free Fire x Alok Vale Vale Music Video - Free Fire India Official (1080p, h264, youtube).mp4"
+                    autoplay muted loop playsinline></video>
+                <div class="content">
+                    <section class="left">
+                        <img style="max-width: 300px; min-width: 120px; padding: 0;" src="./img/landing/tenPhim.png"
+                            alt="">
+
+                        <div class="d-flex mt-2">
+                            <button id="playBtn" class="btn btn-light m-2">
+                                <i id="playIcon" class="fa-solid fa-play" style="color: black; padding: 0%;"></i> Play
+                                Now
+                            </button>
+                            <button class="btn btn-secondary m-2">
+                                <i class="bi bi-info-circle" style=" padding: 0%;"></i>
+                                <a href="https://www.youtube.com/c/GarenaFreeFireVN"
+                                    style="text-decoration: none; color: aliceblue;">More Info</a>
+                            </button>
+                        </div>
+                    </section>
+                </div>
+                <script>
+                    const video = document.getElementById("homeVideo");
+                    const playBtn = document.getElementById("playBtn");
+                    const playIcon = document.getElementById("playIcon");
+
+                    playBtn.addEventListener("click", () => {
+                        if (video.muted) {
+                            video.muted = false;
+                            playIcon.classList.remove("fa-play");
+                            playIcon.classList.add("fa-pause");
+                        }
+                        else {
+                            video.muted = true;
+                            playIcon.classList.remove("fa-pause");
+                            playIcon.classList.add("fa-play");
+                        }
+                        video.play();
+                    });
+                </script>
+            </section>
+        </div>
+        <!-- video -->
+
+        <!-- sliders -->
+        <div class="slider-box">
+            <!-- Trending -->
+            <div class="container-fluid slider">
+                <section class="d-flex justify-content-between margin-right">
+                    <p class="text-white"> <b>Tanker Top 1</b> </p>
+                    <div class="">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active tab-change-btn" aria-current="true" aria-label="Slide 1"></button>
+                        <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </section>
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner" style="position: relative; overflow: visible;">
+                        <div class="carousel-item active">
+                            <section class="d-flex" style="">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="carousel-item">
+                            <section class="d-flex">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="carousel-item">
+                            <section class="d-flex">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="img/landing/Ngan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Drama -->
+            <div class="container-fluid  slide2">
+                <section class="d-flex justify-content-between margin-right margin-title">
+                    <p class="text-white text-bol"> <b>Support Team</b> </p>
+                    <div class="">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active tab-change-btn" aria-current="true" aria-label="Slide 1"></button>
+                        <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </section>
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner" style="position: relative; overflow: visible;">
+                        <div class="carousel-item active">
+                            <section class="d-flex">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="carousel-item">
+                            <section class="d-flex ">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="carousel-item">
+                            <section class="d-flex ">
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+                                <div class="card">
+                                    <img style="max-width: 250px; max-height: 200px;" src="./img/landing/Nhan1.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <section class="d-flex justify-content-between">
+                                            <div>
+                                                <i class="bi bi-play-circle-fill card-icon"></i>
+                                                <i class="bi bi-plus-circle card-icon"></i>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-arrow-down-circle card-icon"></i>
+                                            </div>
+                                        </section>
+                                        <section class="d-flex align-items-center justify-content-between">
+                                            <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                            </p>
+                                            <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                                class="border netflix-card-text p-1 text-white">HD</span>
+
+                                        </section>
+                                        <span class="netflix-card-text text-white">Provocative • Psychological •
+                                            Thriller</span>
+                                    </div>
+                                </div>
+
+                            </section>
+                            <section class="d-flex align-items-center justify-content-between">
+                                <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                </p>
+                                <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                    class="border netflix-card-text p-1 text-white">HD</span>
+
+                            </section>
+                            <span class="netflix-card-text text-white">Provocative • Psychological •
+                                Thriller</span>
+                        </div>
+                    </div>
+                    </section>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+
+
+    <!-- Romance -->
+    <div class="container-fluid  slide3">
+        <section class="d-flex justify-content-between margin-right margin-title2">
+            <p class="text-white"> <b>Hinder Team</b> </p>
+            <div class="">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                    class="active tab-change-btn" aria-current="true" aria-label="Slide 1"></button>
+                <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button class="tab-change-btn" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+        </section>
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner" style="position: relative; overflow: visible;">
+                <div class="carousel-item active">
+                    <section class="d-flex ">
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="carousel-item">
+                    <section class="d-flex">
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="carousel-item">
+                    <section class="d-flex ">
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img style="max-width: 250px; max-height: 200px;" src="img/landing/Thien1.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <section class="d-flex justify-content-between">
+                                    <div>
+                                        <i class="bi bi-play-circle-fill card-icon"></i>
+                                        <i class="bi bi-plus-circle card-icon"></i>
+                                    </div>
+                                    <div>
+                                        <i class="bi bi-arrow-down-circle card-icon"></i>
+                                    </div>
+                                </section>
+                                <section class="d-flex align-items-center justify-content-between">
+                                    <p class="netflix-card-text m-0" style="color: rgb(0, 186, 0);">97% match
+                                    </p>
+                                    <span class="m-2 netflix-card-text text-white">Limited Series</span> <span
+                                        class="border netflix-card-text p-1 text-white">HD</span>
+
+                                </section>
+                                <span class="netflix-card-text text-white">Provocative • Psychological •
+                                    Thriller</span>
+                            </div>
+                        </div>
+
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    </div>
+    <!-- sliders-end -->
+
+
+    <!-- footer  -->
+    <div class="container footer">
+        <div class="row">
+            <div class="col-md-10 mx-auto">
+                <div class="row">
+                    <div class="col-md-3">
+                        <ul>
+                            <li>Đỗ Minh Thuận</li>
+                            <li>Mỹ Ngân</li>
+                            <li>Thanh Nhàn</li>
+                            <li>Nguyễn Trung Thiện</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <li>Sáng Tác</li>
+                            <li>Top 1 Sever</li>
+                            <li>Hỗ trợ đẳng cấp</li>
+                            <li>Trùm KS</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <li>2005</li>
+                            <li>2006</li>
+                            <li>2007</li>
+                            <li>2005</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <li>ThuanDoMith</li>
+                            <li>ebeNgan</li>
+                            <li>ebeNhan</li>
+                            <li>ThienCaca</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <p class="footer-copyright pt-5 pb-2 font-weight-lighter text-muted">
+                <i class="fa-regular fa-copyright"></i>Mr.ThuanDoMith
+            </p>
+        </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"> </script>
+    <script src="../Netflix-with-Bootstrap-master/js/main.js"></script>
+</body>
+
+</html>
